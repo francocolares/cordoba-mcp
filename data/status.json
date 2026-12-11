@@ -1,7 +1,7 @@
 {
-  "last_run": "2026-12-10T00:12:34.341Z",
+  "last_run": "2026-12-11T02:44:47.572Z",
   "validation": {
-    "at": "2026-12-10T00:12:34.341Z",
+    "at": "2026-12-11T02:44:47.572Z",
     "status": "ok",
     "checks": [
       {
@@ -27,14 +27,14 @@
     ],
     "schema_hash": "aa2db88fa6f94b61",
     "bundle_hash": "5f193dc82990382d438679c90a7fb9f3650619e36628024cbbb051ca86e24d15",
-    "row_count": 65
+    "row_count": 72
   },
   "scraped": true,
   "counts": {
-    "total": 173,
-    "active": 65,
+    "total": 180,
+    "active": 72,
     "inactive": 108,
-    "added": 2,
+    "added": 7,
     "updated": 0,
     "removed": 0,
     "readded": 0
