@@ -1,23 +1,13 @@
 {
-  "last_run": "2026-12-17T15:53:39.757Z",
+  "last_run": "2026-12-18T15:52:29.415Z",
   "validation": {
-    "at": "2026-12-17T15:53:39.757Z",
-    "status": "ok",
+    "at": "2026-12-18T15:52:29.415Z",
+    "status": "warn",
     "checks": [
       {
-        "level": "ok",
-        "code": "page_ok",
-        "message": "La página de la agenda responde 200"
-      },
-      {
-        "level": "ok",
-        "code": "bundle_present",
-        "message": "Bundle presente: https://documentos.cordoba.gob.ar/MUNCBA/plugins/agenda-cultura/main.js?ver=1"
-      },
-      {
-        "level": "ok",
-        "code": "sheet_id_ok",
-        "message": "El sheet ID sigue siendo el mismo"
+        "level": "warn",
+        "code": "page_blocked",
+        "message": "No se pudo leer la página de la agenda: fetch failed"
       },
       {
         "level": "ok",
@@ -26,20 +16,20 @@
       }
     ],
     "schema_hash": "aa2db88fa6f94b61",
-    "bundle_hash": "5f193dc82990382d438679c90a7fb9f3650619e36628024cbbb051ca86e24d15",
-    "row_count": 88
+    "bundle_hash": null,
+    "row_count": 35
   },
   "scraped": true,
   "counts": {
-    "total": 196,
-    "active": 88,
-    "inactive": 108,
-    "added": 0,
+    "total": 197,
+    "active": 35,
+    "inactive": 162,
+    "added": 1,
     "updated": 0,
-    "removed": 0,
+    "removed": 54,
     "readded": 0
   },
   "source": "Agenda Turística – Municipalidad de Córdoba (turismo_muni) – https://turismo.cordoba.gob.ar/agenda-turistica/",
   "schema_hash": "aa2db88fa6f94b61",
-  "bundle_hash": "5f193dc82990382d438679c90a7fb9f3650619e36628024cbbb051ca86e24d15"
+  "bundle_hash": null
 }
